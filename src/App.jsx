@@ -20,7 +20,7 @@ const roadmap = [
       { type: "Video", label: "ByteByteGo — System Design Fundamentals Full Playlist", url: "https://www.youtube.com/playlist?list=PLCRMIe5FDPsd0gVs500xeOewfySTsmEjf" },
       { type: "Video", label: "Gaurav Sen — Introduction to System Design Series", url: "https://www.youtube.com/watch?v=quLrc3PbuIw&list=PLMCXHnjXnTnvo6alSjVkgxV-VH6EPyvoX" },
       { type: "Video", label: "Gaurav Sen — CAP Theorem Simplified (11 min)", url: "https://www.youtube.com/watch?v=kwCFHLbIhak" },
-      { type: "Book", label: "DDIA by Kleppmann — Chapter 1: Reliable, Scalable Systems (Libgen)", url: "https://libgen.is/search.php?req=designing+data+intensive+applications+kleppmann&lg_topic=libgen&open=0&view=simple&res=25&phrase=1&column=def" },
+      { type: "Book", label: "Book: Designing Data-Intensive Applications — Martin Kleppmann (O'Reilly, 2017)", url: "" },
       { type: "Article", label: "System Design Primer — Complete Free Guide on GitHub", url: "https://github.com/donnemartin/system-design-primer" },
       { type: "Article", label: "Cloudflare — What is Latency? (Clear beginner explanation)", url: "https://www.cloudflare.com/learning/performance/glossary/what-is-latency" },
     ],
@@ -43,7 +43,8 @@ const roadmap = [
       { name: "DNS & Networking Basics", details: "How DNS resolution works, TCP vs UDP, HTTP/1.1 vs HTTP/2 vs HTTP/3, TLS handshake overview", practice: null }
     ],
     resources: [
-      { type: "Book", label: "DDIA Chapters 3,4,5 — Storage, Encoding, Replication (Libgen)", url: "https://libgen.is/search.php?req=designing+data+intensive+applications+kleppmann&lg_topic=libgen&open=0&view=simple&res=25&phrase=1&column=def" },
+      { type: "Book", label: "Designing Data-Intensive Applications — Martin Kleppmann (O'Reilly, 2017)", url: null },
+      { type: "Book", label: "DDIA Chapters 3, 4, 5 — Storage, Encoding, Replication", url: null },
       { type: "Video", label: "ByteByteGo — Load Balancer Explained Visually", url: "https://www.youtube.com/watch?v=sCR3SAVdyCc" },
       { type: "Video", label: "ByteByteGo — Top Caching Strategies You Must Know", url: "https://www.youtube.com/watch?v=bP4BeUjNkXc" },
       { type: "Video", label: "Hussein Nasser — Redis Full Crash Course (Node.js focused)", url: "https://www.youtube.com/watch?v=sVCZo5B8ghE" },
@@ -73,8 +74,8 @@ const roadmap = [
       { name: "Google Drive / Dropbox", details: "Chunked file uploads, conflict resolution strategies, delta sync (send only changes), offline support concepts", practice: "Design the sync protocol in detail on paper — where do conflicts happen and how to resolve?" }
     ],
     resources: [
-      { type: "Book", label: "System Design Interview Vol 1 — Alex Xu (Download on Libgen)", url: "https://libgen.is/search.php?req=system+design+interview+alex+xu&lg_topic=libgen&open=0&view=simple&res=25&phrase=1&column=def" },
-      { type: "Book", label: "System Design Interview Vol 2 — Alex Xu (Download on Libgen)", url: "https://libgen.is/search.php?req=system+design+interview+vol+2+alex+xu&lg_topic=libgen&open=0&view=simple&res=25&phrase=1&column=def" },
+      { type: "Book", label: "Book: System Design Interview – An insider's guide — Alex Xu (ByteByteGo, 2020)", url: "" },
+      { type: "Book", label: "Book: System Design Interview – An insider's guide, Volume 2 — Alex Xu (ByteByteGo, 2022)", url: "" },
       { type: "Video", label: "Gaurav Sen — Design a URL Shortener System", url: "https://www.youtube.com/watch?v=fMZMm_0ZhK4" },
       { type: "Video", label: "Gaurav Sen — Design WhatsApp Messenger", url: "https://www.youtube.com/watch?v=vvhC64hQZMk" },
       { type: "Video", label: "ByteByteGo — Design YouTube Step by Step", url: "https://www.youtube.com/watch?v=jPKTo1iGQiE" },
@@ -103,7 +104,7 @@ const roadmap = [
       { name: "Rate Limiting Algorithms", details: "Token bucket, leaky bucket, sliding window log, sliding window counter — understand all four, implement at least two", practice: "Implement token bucket rate limiter as Express middleware using Redis for distributed state" }
     ],
     resources: [
-      { type: "Book", label: "DDIA Chapters 7,8,9 — Transactions, Distributed Systems (Libgen)", url: "https://libgen.is/search.php?req=designing+data+intensive+applications+kleppmann&lg_topic=libgen&open=0&view=simple&res=25&phrase=1&column=def" },
+      { type: "Book", label: "Book: Designing Data-Intensive Applications — Martin Kleppmann (O'Reilly, 2017)", url: "" },
       { type: "Video", label: "Martin Kleppmann — Distributed Systems Lectures (Cambridge, Free)", url: "https://www.youtube.com/playlist?list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB" },
       { type: "Video", label: "Gaurav Sen — Consistent Hashing Explained Visually", url: "https://www.youtube.com/watch?v=zaRkONvyGr8" },
       { type: "Video", label: "ByteByteGo — Database Sharding Explained Step by Step", url: "https://www.youtube.com/watch?v=5faMjKuB9bc" },
@@ -131,7 +132,7 @@ const roadmap = [
       { name: "Docker & Kubernetes Basics", details: "Containerization concepts, pods, deployments, services, ingress controllers — enough to understand how your apps run in production", practice: "Dockerize one of your Node.js + MongoDB apps, write a clean docker-compose.yml that runs everything" }
     ],
     resources: [
-      { type: "Book", label: "Building Microservices — Sam Newman (Download on Libgen)", url: "https://libgen.is/search.php?req=building+microservices+sam+newman&lg_topic=libgen&open=0&view=simple&res=25&phrase=1&column=def" },
+      { type: "Book", label: "Book: Building Microservices, 2nd Edition — Sam Newman (O'Reilly, 2021)", url: "" },
       { type: "Video", label: "Hussein Nasser — Microservices vs Monolith When to Switch", url: "https://www.youtube.com/watch?v=Srhzo3aob8E" },
       { type: "Video", label: "TechWorld with Nana — Docker Tutorial Full Beginner Course", url: "https://www.youtube.com/watch?v=3c-iBn73dDE" },
       { type: "Video", label: "TechWorld with Nana — Kubernetes Complete Beginner Course", url: "https://www.youtube.com/watch?v=X48VuDVv0do" },
@@ -339,13 +340,19 @@ export default function App() {
             <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
               {phase.resources.map((r, i) => {
                 const rc = resourceColors[r.type] || resourceColors.Article;
-                return (
+                return r.url ? (
                   <a key={i} href={r.url} target="_blank" rel="noopener noreferrer" className="rl"
                     style={{ padding: "11px 14px", background: rc.bg, border: `1px solid ${rc.border}` }}>
                     <span style={{ fontFamily: "Space Mono,monospace", fontSize: "8px", color: rc.text, border: `1px solid ${rc.border}`, padding: "2px 7px", minWidth: 58, textAlign: "center", letterSpacing: "1px", flexShrink: 0 }}>{r.type}</span>
                     <span style={{ fontFamily: "Space Mono,monospace", fontSize: "11px", color: "#999", lineHeight: 1.5, flex: 1 }}>{r.label}</span>
                     <span style={{ color: "#303040", fontSize: 14, flexShrink: 0 }}>↗</span>
                   </a>
+                ) : (
+                  <div key={i} className="rl"
+                    style={{ padding: "11px 14px", background: rc.bg, border: `1px solid ${rc.border}`, cursor: "default" }}>
+                    <span style={{ fontFamily: "Space Mono,monospace", fontSize: "8px", color: rc.text, border: `1px solid ${rc.border}`, padding: "2px 7px", minWidth: 58, textAlign: "center", letterSpacing: "1px", flexShrink: 0 }}>{r.type}</span>
+                    <span style={{ fontFamily: "Space Mono,monospace", fontSize: "11px", color: "#999", lineHeight: 1.5, flex: 1 }}>{r.label}</span>
+                  </div>
                 );
               })}
             </div>
